@@ -1,0 +1,36 @@
+
+#red{
+    color: red;
+   
+}
+#blue{
+    color: blue;
+    
+}
+#orange{
+    color: orange;
+    
+}
+#green{
+    color: green;
+   
+}
+#yellow{
+    color: yellow;
+   
+}
+.color-red{
+    font-weight: normal;
+}
+.color-blue{
+    font-weight: normal;
+}
+.color-orange{
+    font-weight: normal;
+}
+.color-green{
+    font-weight: normal;
+}
+.color-yellow{
+    font-weight: normal;
+}
